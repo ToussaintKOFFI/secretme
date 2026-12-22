@@ -39,3 +39,4 @@ Les clés d’un prestataire de paiement et les clés VAPID ne sont pas fournies
 La conception et l’installation sont documentées dans [`docs/architecture.md`](docs/architecture.md), [`docs/dictionnaire-donnees.md`](docs/dictionnaire-donnees.md), le [guide WAMP](docs/installation-wamp.md) et le [guide du service temps réel](docs/temps-reel.md).
 
 La gestion de la banque Action ou Vérité et son import CSV/XLSX sont décrits dans [`docs/action-ou-verite.md`](docs/action-ou-verite.md).
+"# secretme" 
