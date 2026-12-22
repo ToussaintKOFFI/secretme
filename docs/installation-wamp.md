@@ -48,6 +48,7 @@ Les tableaux PHP dans `config/` lisent les variables d’environnement suivantes
 | Variable | Usage |
 |---|---|
 | `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Connexion MySQL. |
+| `DB_SSL_CA` | Chemin vers le certificat CA MySQL si le fournisseur exige une connexion TLS. |
 | `APP_BASE_URL` | Déduit du chemin de `public/index.php` : `/secretme/public` sous WAMP ou vide si `public/` est le document root. À définir uniquement pour remplacer ce chemin. |
 | `APP_PUBLIC_ORIGIN` | Origine complète pour les liens de confirmation envoyés par e-mail, par exemple `http://localhost` en local et `https://secretme.com` en production. |
 | `APP_TIMEZONE` | Par défaut `Africa/Abidjan`. |
