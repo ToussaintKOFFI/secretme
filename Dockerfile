@@ -51,11 +51,11 @@ COPY composer.json composer.lock ./
 # --------------------------------------------------
 # 6. Installation des dépendances PHP
 # --------------------------------------------------
-
 RUN composer install \
     --no-dev \
     --optimize-autoloader \
-    --no-interaction
+    --no-interaction \
+    --no-progress -vvv
 
 # --------------------------------------------------
 # 7. Copie du reste du projet
