@@ -1,0 +1,17 @@
+{
+  "id": "./index.php",
+  "name": "SecretMe — Ose dire. Reste anonyme.",
+  "short_name": "SecretMe",
+  "description": "Reçois des mots sincères et partage les tiens, à ton rythme.",
+  "lang": "fr",
+  "start_url": "./index.php?r=home",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#090610",
+  "theme_color": "#090610",
+  "icons": [
+    { "src": "assets/images/secretme-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

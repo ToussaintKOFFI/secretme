@@ -1,0 +1,14 @@
+{
+    "require": {
+        "minishlink/web-push": "^10.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "SecretMe\\Api\\": "api/",
+            "SecretMe\\Controllers\\": "controllers/",
+            "SecretMe\\Core\\": "core/",
+            "SecretMe\\Models\\": "models/",
+            "SecretMe\\Services\\": "services/"
+        }
+    }
+}

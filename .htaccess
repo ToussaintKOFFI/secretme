@@ -1,0 +1,11 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:core|controllers|models|services|views|config|database|docs|scripts)/ - [F,L,NC]
+RewriteRule ^bootstrap\.php$ - [F,L,NC]
+RewriteRule ^realtime/ - [F,L,NC]
+RewriteRule ^vendor/ - [F,L,NC]
+RewriteRule ^storage/ - [F,L,NC]
+RewriteRule ^(?:\.env(?:\..*)?|composer\.(?:json|lock)|README\.md)$ - [F,L,NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([a-z0-9-]+)/?$ index.php?r=$1 [QSA,L,NC]

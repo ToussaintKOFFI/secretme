@@ -1,0 +1,1 @@
+<?php $pageTitle='Page introuvable — SecretMe'; ?><section class="simple-page"><span class="empty-glyph"><?= icon('spark') ?></span><span class="eyebrow">404 · Page manquante</span><h1>Cette page s’est éclipsée.</h1><p>Le lien n’existe plus, ou tu n’as pas accès à cet espace.</p><a class="button button-small" href="<?= e(route('home')) ?>">Retour à l’accueil</a></section>

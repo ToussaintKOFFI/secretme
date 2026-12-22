@@ -1,0 +1,16 @@
+<?php $pageTitle='Mes calendriers — SecretMe'; ?>
+<div class="page-wrap narrow-page moments-page">
+    <header class="page-heading moments-heading"><div><span class="eyebrow">Les dates qui nous rassemblent</span><h1>Mes calendriers</h1><p>Anniversaires, fêtes et petits moments à préparer ensemble.</p></div><span class="heading-mark"><?= icon('spark') ?></span></header>
+    <details class="moment-composer"><summary><span class="moment-add">＋</span><span><strong>Créer un calendrier</strong><small>Famille, amis, couple ou communauté</small></span><span class="composer-chevron">⌄</span></summary>
+        <form method="post" action="<?= e(route('calendar-create')) ?>" class="moment-form"><?= csrf_field() ?><label>Nom du calendrier<input name="nom" minlength="2" maxlength="100" required placeholder="Notre famille"></label><label>Type<select name="type"><option value="famille">Famille</option><option value="amis">Amis</option><option value="couple">Couple</option><option value="promotion">Promotion</option><option value="communaute">Communauté</option><option value="autre">Autre</option></select></label><label>Description <span class="optional">facultatif</span><textarea name="description" maxlength="500" rows="2" placeholder="Les dates et moments de notre groupe…"></textarea></label><button class="button button-small" type="submit">Créer mon calendrier <?= icon('arrow') ?></button></form>
+    </details>
+    <form method="post" action="<?= e(route('calendar-join')) ?>" class="join-calendar-form"><?= csrf_field() ?><label for="calendar-code">Tu as reçu un code d’invitation ?</label><div><input id="calendar-code" name="code_invitation" minlength="12" maxlength="12" required placeholder="Ex. A4B8C2D90E31" autocomplete="off"><button class="button button-small" type="submit">Rejoindre</button></div></form>
+    <section class="calendar-list" aria-label="Tes calendriers">
+        <?php if($calendars): foreach($calendars as $calendar): ?>
+        <?php $calendarImage=$calendar['type']==='famille'?'calendar-sunset.jpg':($calendar['type']==='couple'?'dashboard-surprise.jpg':'activity-beach.jpg'); ?><a class="calendar-card calendar-type-<?= e($calendar['type']) ?>" href="<?= e(route('calendar',['id'=>$calendar['id']])) ?>"><span class="calendar-card-art" aria-hidden="true"><img src="<?= e($app['base_url']) ?>/assets/images/<?= e($calendarImage) ?>" alt="" loading="lazy"></span><span class="calendar-card-copy"><small><?= e(ucfirst($calendar['type'])) ?> · <?= (int)$calendar['membres'] ?> membre<?= (int)$calendar['membres']===1?'':'s' ?></small><strong><?= e($calendar['nom']) ?></strong><span><?= (int)$calendar['evenements'] ?> événement<?= (int)$calendar['evenements']===1?'':'s' ?></span></span><?= icon('chevron') ?></a>
+        <?php endforeach; else: ?>
+        <div class="empty-state calendar-empty"><span class="empty-glyph"><?= icon('spark') ?></span><h2>Ton premier calendrier commence ici.</h2><p>Crée un espace et partage son code avec tes proches pour préparer un anniversaire ou une sortie.</p></div>
+        <?php endif ?>
+    </section>
+    <a class="moment-activities-link" href="<?= e(route('activities')) ?>"><span><?= icon('flame') ?></span><span><strong>Sorties &amp; activités</strong><small>Découvre les invitations de la communauté</small></span><?= icon('arrow') ?></a>
+</div>

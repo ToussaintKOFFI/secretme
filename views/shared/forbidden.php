@@ -1,0 +1,1 @@
+<?php $pageTitle='Accès restreint — SecretMe'; ?><section class="simple-page"><span class="empty-glyph"><?= icon('lock') ?></span><span class="eyebrow">Espace protégé</span><h1>Accès réservé.</h1><p>Cette page est accessible aux personnes qui administrent SecretMe.</p><a class="button button-small" href="<?= e(route('home')) ?>">Retour à l’accueil</a></section>

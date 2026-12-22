@@ -1,0 +1,7 @@
+/vendor/
+/realtime/node_modules/
+/storage/albums/
+/storage/realtime.secret
+/config/push.local.php
+/config/mail.local.php
+/config/.push-key-generation.tmp

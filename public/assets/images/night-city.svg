@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 270" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#39105d" stop-opacity="0"/><stop offset="1" stop-color="#140b20" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6c1bff" stop-opacity=".1"/><stop offset=".53" stop-color="#d137ff"/><stop offset="1" stop-color="#792dff" stop-opacity=".2"/></linearGradient>
+  </defs>
+  <rect width="390" height="270" fill="url(#sky)"/>
+  <path d="M0 95c55-45 100 33 157 7s82-73 135-40 67 3 98-17" fill="none" stroke="url(#wave)" stroke-width="2" opacity=".9"/>
+  <path d="M0 137c53-30 100 20 152 8s79-43 122-18 83 20 116-5" fill="none" stroke="#9b29ff" stroke-width="2" opacity=".54"/>
+  <path d="M0 177c54-34 90-2 139-3s89-34 135-13 77 7 116-17" fill="none" stroke="#922cff" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 230h25v-24h11v24h9v-38h12v38h9v-27h14v27h12v-48h14v48h9v-25h15v25h12v-34h12v34h12v-56h17v56h10v-29h13v29h11v-43h15v43h8v-28h13v28h11v-52h18v52h8v-35h15v35h12v-24h12v24h14v-42h19v42h10v-29h12v29h18v40H0Z" fill="#090711"/>
+  <path d="M0 238h390v32H0z" fill="#080610"/>
+  <g fill="#080610">
+    <path d="M29 207c-1-15 2-30 6-41-8 10-13 12-19 12 9-2 16-7 23-16-3-10-8-15-15-20 9 3 17 11 21 21 5-12 11-18 20-21-9 7-14 16-17 27 9 5 17 5 25 3-11 4-18 4-27 1-6 11-8 21-6 34z"/>
+    <path d="M32 206h8v32h-8z"/>
+  </g>
+</svg>
