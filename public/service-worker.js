@@ -1,4 +1,4 @@
-const CACHE = 'secretme-static-v21';
+const CACHE = 'secretme-static-v22';
 const STATIC = ['./manifest.json', './assets/css/app.css?v=29', './assets/js/app.js?v=12', './assets/js/realtime-client.js?v=4', './assets/js/social.js?v=7', './assets/js/profile-sharing.js?v=1', './assets/images/secretme-mark.svg', './assets/images/night-city.svg', './assets/images/auth-mobile-bg-love.jpg', './offline.html'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(STATIC)));
@@ -18,7 +18,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   event.respondWith(caches.match(request).then((cached) => cached || fetch(request).then((response) => {
-    if (response.ok) caches.open(CACHE).then((cache) => cache.put(request, response.clone()));
+    if (response.ok) {
+      const responseToCache = response.clone();
+      event.waitUntil(caches.open(CACHE).then((cache) => cache.put(request, responseToCache)));
+    }
     return response;
   })));
 });
