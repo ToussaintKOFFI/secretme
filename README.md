@@ -40,3 +40,29 @@ La conception et l’installation sont documentées dans [`docs/architecture.md`
 
 La gestion de la banque Action ou Vérité et son import CSV/XLSX sont décrits dans [`docs/action-ou-verite.md`](docs/action-ou-verite.md).
 "# secretme" 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mysql://raffadmin:••••••••••••@vxw79dqg.public.db.raffusercloud.com:20480/defaultdb?ssl-mode=REQUIRED
+
+vvdaXkfUI-boWQZ1P_3nDAiRpyeNHssv
+
+Host
+vxw79dqg.public.db.raffusercloud.com
+Port
+20480
+Database
+defaultdb
+User
+raffadmin
