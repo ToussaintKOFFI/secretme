@@ -26,9 +26,12 @@ final class Database
                 PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
                 PDO::ATTR_EMULATE_PREPARES => false,
             ];
+            if (!empty($config['ssl_required']) && empty($config['ssl_ca'])) {
+                throw new \PDOException('DATABASE_URL exige TLS. Configure DB_SSL_CA avec le certificat CA MySQL.', 9001);
+            }
             if (!empty($config['ssl_ca'])) {
                 if (!defined('PDO::MYSQL_ATTR_SSL_CA')) {
-                    throw new \RuntimeException('Le support SSL de PDO MySQL est indisponible.');
+                    throw new \PDOException('Le support SSL de PDO MySQL est indisponible.', 9001);
                 }
                 $options[constant('PDO::MYSQL_ATTR_SSL_CA')] = $config['ssl_ca'];
                 if (defined('PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT')) {

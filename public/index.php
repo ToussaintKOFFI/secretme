@@ -156,6 +156,8 @@ try {
         $error->getLine()
     ));
     $databaseIssue = match ($databaseErrorCode) {
+        '9001' => 'ssl',
+        '9002' => 'config',
         '2002','2003' => 'server',
         '1045' => 'credentials',
         '1049' => 'database',
